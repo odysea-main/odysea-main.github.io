@@ -1231,6 +1231,194 @@ a {
   .carousel-caption { padding: 16px 18px 20px; }
 }
 
+/* Fellows Page */
+
+.page-section {
+  padding-top: calc(var(--section-spacing-y) * 1.0);
+  padding-bottom: calc(var(--section-spacing-y) * 1.1);
+  border-top: none; /* removes the divider line between sections */
+}
+
+/* .page-section:last-child {
+  padding-bottom: calc(var(--section-spacing-y) * 1.6);
+} */
+
+
+.fellow-grid {
+  margin-top: 2.25rem;
+}
+
+/* --- Fellow cards --- */
+.fellow-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 2rem;
+}
+
+.fellow-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 28px 20px;
+}
+
+.fellow-avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+  margin-bottom: 16px;
+  display: block;
+}
+
+.fellow-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-main);
+  color: var(--accent-secondary);
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.fellow-card h3 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.fellow-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.fellow-linkedin {
+  display: inline-flex;
+  color: var(--text-faint);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.fellow-linkedin {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.3rem;
+  border-radius: 6px;
+  color: var(--accent-secondary);
+  transition: color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+}
+
+.fellow-linkedin:hover,
+.fellow-linkedin:focus-visible {
+  color: var(--accent-secondary-hover);
+  background-color: var(--accent-secondary-glow);
+  transform: scale(1.1);
+}
+
+
+
+/* --- Projects --- */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.project-card h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.project-fellows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.project-fellow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.mini-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+  display: block;
+}
+
+.mini-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-main);
+  color: var(--accent-secondary);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.project-links {
+  margin-top: auto;
+  padding-top: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.project-link:hover,
+.project-link:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent-hover);
+}
+
+.fellows-footer {
+  border-top: none;
+  padding: 0 0 32px;
+}
+
+.fellows-footer .footer-bottom {
+  border-top: none;
+  padding-top: 0;
+}
+
+
 /* ==========================================================================
    15. Community CTA & Footer
    ========================================================================== */

@@ -5,13 +5,14 @@ import { NavItem, Track, Card, Stat, TeamMember, JoinLink, GetInvolvedOption, Cu
 // detail is genuinely local (e.g. the organizing team's home base). ---
 
 export const navItems: NavItem[] = [
-  { label: 'Tracks', href: '#tracks' },
+  // { label: 'Tracks', href: '#tracks' },
   { label: 'Curriculum', href: '#curriculum' },
-  { label: 'Gallery', href: '#gallery' },
+  // { label: 'Gallery', href: '#gallery' },
   { label: 'Schedule', href: '#schedule' },
   { label: 'Team', href: '#team' },
-  { label: 'Advisors', href: '#advisors' },
-  { label: 'Get Involved', href: '#get-involved' },
+  // { label: 'Advisors', href: '#advisors' },
+  // { label: 'Fellows', href: 'fellows.html' },
+  // { label: 'Get Involved', href: '#get-involved' },
 ];
 
 export const footerNavItems: NavItem[] = [
@@ -78,10 +79,17 @@ export const precedentStats: Stat[] = [
 export const coreTeam: TeamMember[] = [
   { 
     name: 'Jared Cheang', 
-    role: 'Project Manager', 
+    role: 'Program Manager', 
     description: 'AI Safety researcher exploring Human-AI Alignment and AI Control.',
     link: 'https://www.linkedin.com/in/jared-cheang/',
     image: '/assets/team/jared.jpg'
+  },
+  {
+    name: 'Alicia Lam',
+    role: 'Project Manager',
+    description: 'Healthcare software and analytics professional building responsible AI practice.',
+    link: 'https://www.linkedin.com/in/alicia-lam-898644211/',
+    image: '/assets/team/alicia.jpg'
   },
   { 
     name: 'Chanel Huang', 
